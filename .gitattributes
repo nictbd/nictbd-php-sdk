@@ -1,0 +1,5 @@
+/.gitignore export-ignore
+/.gitattributes export-ignore
+/test.php export-ignore
+/vendor export-ignore
+/composer.lock export-ignore

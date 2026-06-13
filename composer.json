@@ -1,0 +1,21 @@
+{
+    "name": "nictbd/php-sdk",
+    "description": "NICTBD.COM PHP SDK for Payment Gateway integration",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "NICTBD.COM"
+        }
+    ],
+    "minimum-stability": "stable",
+    "autoload": {
+        "psr-4": {
+            "Nictbd\\": "src/"
+        }
+    },
+    "require": {
+        "php": "^8.1",
+        "ext-curl": "*"
+    }
+}
